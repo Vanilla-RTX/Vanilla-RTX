@@ -1,0 +1,26 @@
+{
+    "format_version": "1.26.70",
+    "minecraft:client_biome": {
+        "description": {
+            "identifier": "minecraft:ice_caves"
+        },
+        "components": {
+            "minecraft:fog_appearance": {
+                "fog_identifier": "minecraft_rtx:fog_ice_caves"
+            },
+            "minecraft:water_appearance": {
+                "surface_color": "#14559b"
+            },
+            "minecraft:ambient_sounds": {
+                "underwater_addition": {
+                    "asset": "ambient.underwater.additions",
+                    "chance": 0.01
+                },
+                "underwater_loop": "ambient.underwater.loop"
+            },
+            "minecraft:biome_music": {
+                "music_definition": "sulfur_caves"
+            }
+        }
+    }
+}
