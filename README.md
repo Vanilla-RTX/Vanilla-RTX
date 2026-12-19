@@ -1,7 +1,7 @@
 # Vanilla-RTX
 Vanilla RTX Resource Packs for Minecraft with Ray Tracing.  
 
-⚠️ Windows 10/11 - Bedrock Edition +26.50 Only.  
+⚠️ Windows 10/11 - Bedrock Edition +26.70 Only.  
 ⚠️ Dedicated DXR-capable hardware required.  
 </br>
 [![Discord](https://img.shields.io/discord/721377277480402985?style=flat-square&logo=discord&logoColor=F4E9D3&label=Discord&color=F4E9D3&cacheSeconds=86400)](https://discord.gg/A4wv4wwYud) 
@@ -15,7 +15,7 @@ Vanilla RTX Resource Packs for Minecraft with Ray Tracing.
 This project maintains full ray tracing support for Minecraft’s default resources in a manner that integrates seamlessly while bringing together a cohesive art direction for Minecraft RTX that remains fanatically faithful to the vanilla game.
 
 <p align="center"> <a href="https://apps.microsoft.com/detail/9n6pcrz5v9dj?referrer=appbadge&mode=full">
-<img alt="GetfromVanillaRTXAppBanner" src="https://github.com/user-attachments/assets/93d94804-ceb1-4462-ac38-abff42cf2d63" />
+<img alt="GetfromVanillaRTXAppBanner" src=".github/assets/GetFromAppBanner.png" />
 </p>
 
 - **[Vanilla RTX:](https://mcpedl.com/vanilla-rtx)** Uses 16x heightmaps with 192x normal maps generated based on height differences.  
@@ -35,9 +35,14 @@ This project maintains full ray tracing support for Minecraft’s default resour
 Initial goal of this project was to create a fresh Bedrock Edition equivalent of [Vanilla Normals Renewed](https://github.com/Poudingue/Vanilla-Normals-Renewed). This effort later evolved into Vanilla RTX Normals. Vanilla RTX now strives to provide an ideal default ray-traced Minecraft experience for all Bedrock Edition players.  
 
 ## Images
-![vanilla-rtx-copper-age-main-cover-image_minecraft-rtx](https://github.com/user-attachments/assets/b596912f-a556-49c8-8430-0407503f8703)
-![vanilla-rtx-normals-minecraft-rtx-cover-image](https://github.com/user-attachments/assets/415892b6-cf17-40eb-8fbf-26e602518cb8)
-![vanilla-rtx-opus-minecraft-rtx-cover-image](https://github.com/user-attachments/assets/cd0ba2ec-611a-4b3e-86a9-3c660324d771)
+
+<!-- Cover image -->
+<p align="center">
+    <img alt="vanilla-rtx-cover" src=".github/assets/VanillaRTXCover.jpg" />
+    <img alt="vanilla-rtx-normals-cover" src=".github/assets/VanillaRTXNormalsCover.jpg" />
+    <img alt="vanilla-rtx-opus-cover" src=".github/assets/VanillaRTXOpusCover.jpg" />
+</p>
+
 ![vanilla-rtx-normals-showcase-image](https://github.com/user-attachments/assets/5fee151a-04aa-4d93-8346-b8d4a7747d81)
 ![vanilla-rtx_ice-king-vault-3_minecraft-rtx](https://github.com/user-attachments/assets/3143d5ae-4edc-434c-8b13-9d2b53f49cf9)
 ![vanilla-rtx_mangrove-swamp-fog_minecraft-rtx](https://github.com/user-attachments/assets/ba8c3a0e-1d3d-464d-b71c-a3630f1d71a7)
