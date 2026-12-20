@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.50",
+  "format_version": "1.26.70",
   "minecraft:client_biome": {
     "description": {
       "identifier": "minecraft:dripstone_caves"
