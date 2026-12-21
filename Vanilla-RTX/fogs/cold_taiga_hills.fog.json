@@ -32,21 +32,21 @@
                     "zero_density_height": 266
                 },
                 "weather": {
-                    "max_density": 0.245,
+                    "max_density": 0.146,
                     "uniform": true
                 }
             },
             "media_coefficients": {
                 "air": {
                     "scattering": [
-                        0.01212,
-                        0.01819,
-                        0.02836
+                        0.009671,
+                        0.01109,
+                        0.0219
                     ],
                     "absorption": [
-                        0.08858,
-                        0.05955,
-                        0.02866
+                        0.0677,
+                        0.06334,
+                        0.032
                     ]
                 },
                 "water": {
@@ -63,14 +63,14 @@
                 },
                 "cloud": {
                     "scattering": [
-                        0.09,
-                        0.09,
-                        0.09
+                        0.11,
+                        0.11,
+                        0.11
                     ],
                     "absorption": [
-                        0.09,
-                        0.09,
-                        0.09
+                        0.11,
+                        0.11,
+                        0.11
                     ]
                 }
             }
