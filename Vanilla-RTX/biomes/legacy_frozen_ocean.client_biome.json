@@ -9,7 +9,7 @@
         "fog_identifier": "minecraft_rtx:fog_legacy_frozen_ocean"
       },
       "minecraft:water_appearance": {
-        "surface_color": "#0096F4"
+        "surface_color": "#005FB2"
       },
       "minecraft:biome_music": {
         "underwater_music": true
