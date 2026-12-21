@@ -9,7 +9,7 @@
         "fog_identifier": "minecraft_rtx:fog_snowy_slopes"
       },
       "minecraft:water_appearance": {
-        "surface_color": "#0096F4"
+        "surface_color": "#004999"
       },
       "minecraft:ambient_sounds": {
         "underwater_addition": {

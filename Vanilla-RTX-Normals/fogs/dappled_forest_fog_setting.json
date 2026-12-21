@@ -27,50 +27,50 @@
         "volumetric": {
             "density": {
                 "air": {
-                    "max_density": 0.2,
+                    "max_density": 0.22,
                     "max_density_height": 62,
                     "zero_density_height": 256
                 },
                 "weather": {
-                    "max_density": 0.22,
+                    "max_density": 0.238,
                     "uniform": true
                 }
             },
             "media_coefficients": {
                 "air": {
                     "scattering": [
-                        0.004434,
-                        0.0049896,
-                        0.0066187
+                        0.006834,
+                        0.007837,
+                        0.01547
                     ],
                     "absorption": [
-                        0.1215841,
-                        0.1154114,
-                        0.1080592
+                        0.06055,
+                        0.06044,
+                        0.04509
                     ]
                 },
                 "water": {
                     "scattering": [
-                        0.004999918,
-                        0.016925975,
-                        0.023820313
+                        0.0045,
+                        0.008698,
+                        0.01
                     ],
                     "absorption": [
-                        0.470475984,
-                        0.2834662,
-                        0.231914944
+                        0.42,
+                        0.2219,
+                        0.1764
                     ]
                 },
                 "cloud": {
                     "scattering": [
-                        0.062,
-                        0.062,
-                        0.062
+                        0.09,
+                        0.09,
+                        0.09
                     ],
                     "absorption": [
-                        0.062,
-                        0.062,
-                        0.062
+                        0.09,
+                        0.09,
+                        0.09
                     ]
                 }
             }
