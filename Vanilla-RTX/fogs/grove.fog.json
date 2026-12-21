@@ -52,7 +52,7 @@
             "density": {
                 "air": {
                     "max_density": 0.22,
-                    "max_density_height": 92,
+                    "max_density_height": 100,
                     "zero_density_height": 320
                 },
                 "weather": {
@@ -63,14 +63,14 @@
             "media_coefficients": {
                 "air": {
                     "scattering": [
-                        0.003995,
-                        0.00445,
-                        0.005905
+                        0.01215,
+                        0.01766,
+                        0.02747
                     ],
                     "absorption": [
-                        0.0408,
-                        0.0309,
-                        0.0147
+                        0.07747,
+                        0.05174,
+                        0.02448
                     ]
                 },
                 "water": {

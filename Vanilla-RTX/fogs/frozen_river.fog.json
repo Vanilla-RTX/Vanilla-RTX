@@ -27,33 +27,33 @@
         "volumetric": {
             "density": {
                 "air": {
-                    "max_density": 0.25,
+                    "max_density": 0.275,
                     "max_density_height": 62,
                     "zero_density_height": 192
                 },
                 "weather": {
-                    "max_density": 0.275,
+                    "max_density": 0.3,
                     "uniform": true
                 }
             },
             "media_coefficients": {
                 "air": {
                     "scattering": [
-                        0.004,
-                        0.0045,
-                        0.006
+                        0.009018,
+                        0.01353,
+                        0.02109
                     ],
                     "absorption": [
-                        0.0384,
-                        0.02795,
-                        0.01085
+                        0.06829,
+                        0.04465,
+                        0.02211
                     ]
                 },
                 "water": {
                     "scattering": [
-                        0.0015,
-                        0.004546,
-                        0.01
+                        0.0,
+                        0.001254,
+                        0.0035
                     ],
                     "absorption": [
                         0.34,
