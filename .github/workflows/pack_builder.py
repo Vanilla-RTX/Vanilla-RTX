@@ -32,12 +32,14 @@ What it does, in order:
      than once on the same date, the workflow deletes the previous same-day
      release before recreating it, so the filename is always just the date -
      no counter needed to keep same-day rebuilds from colliding.
-  4. Release notes are written listing every pack + version in this build,
-     what changed since the last build, a Full Changelog compare link
-     (computed from git tags directly - no reliance on GitHub's built-in
-     release-notes generator, so it lands exactly where we put it instead
-     of always being appended at the very end), and an optional static
-     footer.
+  4. Release notes are written top to bottom as: a "What's new" section
+     (a link to the repo's changelog file when CHANGELOG_URL is set, plus a
+     compare link to the previous release computed from git tags directly -
+     no reliance on GitHub's built-in release-notes generator, so it lands
+     exactly where we put it), a table of every pack + version in this
+     build, a table of version changes since the last build, and an
+     optional static footer. Tables are used instead of inline lists so
+     names and versions line up in their own columns when rendered.
 
 Env vars (all optional, set by the workflow):
   BEFORE_SHA             commit SHA before the push (github.event.before)
@@ -53,6 +55,11 @@ Env vars (all optional, set by the workflow):
   RELEASE_NOTES_FOOTER   optional static text appended to the end of every
                          release's notes (e.g. install instructions, a
                          support link). Empty by default.
+  CHANGELOG_URL          optional link to a human-written changelog file
+                         (e.g. a CHANGELOG.md on GitHub). When set, the
+                         release notes link to it, jumping to the heading
+                         of the newest version in the build (a "## 1.2.3"
+                         heading anchors as #123). Empty by default.
   INDEX_FILE_NAME        optional file name for a machine-readable index of
                          every pack in the build (written to dist/ beside
                          the .mcpacks, so it ships as a release asset).
@@ -76,6 +83,7 @@ ENHANCEMENTS_DIR_NAME = os.environ.get("ENHANCEMENTS_DIR_NAME", "__enhancements"
 BUNDLE_NAME_PREFIX = os.environ.get("BUNDLE_NAME_PREFIX", "All-Packs")
 RELEASE_NOTES_FOOTER = os.environ.get("RELEASE_NOTES_FOOTER", "").strip()
 INDEX_FILE_NAME = os.environ.get("INDEX_FILE_NAME", "").strip()
+CHANGELOG_URL = os.environ.get("CHANGELOG_URL", "").strip()
 INDEX_FORMAT = 1
 
 EXCLUDE_PREFIXES = [
@@ -135,7 +143,8 @@ def repo_slug(root: Path):
 def build_full_changelog_line(root: Path, current_tag: str) -> str:
     """Compares current_tag against the most recent *other* existing
     release-* tag, so it works out to the right thing even when this is a
-    same-day rebuild replacing an earlier tag with the same date."""
+    same-day rebuild replacing an earlier tag with the same date. Returns a
+    single markdown line, or "" when the repo slug can't be resolved."""
     repo = repo_slug(root)
     if not repo:
         return ""
@@ -148,8 +157,31 @@ def build_full_changelog_line(root: Path, current_tag: str) -> str:
     )
 
     if prev_tag:
-        return f"**Full Changelog**: [{prev_tag}...{current_tag}]({server}/{repo}/compare/{prev_tag}...{current_tag})"
-    return f"**Full Changelog**: {server}/{repo}/commits/{current_tag}"
+        return f"**Commits since the last build:** [{prev_tag}...{current_tag}]({server}/{repo}/compare/{prev_tag}...{current_tag})"
+    return f"**Commits in this build:** [{current_tag}]({server}/{repo}/commits/{current_tag})"
+
+
+def version_key(version: str):
+    """Sorts dotted versions numerically (1.26.400 > 1.26.39); anything
+    non-numeric sorts first so it never wins as "newest"."""
+    try:
+        return tuple(int(p) for p in version.split("."))
+    except (AttributeError, ValueError):
+        return ()
+
+
+def build_changelog_link(built: dict, changes: list) -> str:
+    """Links CHANGELOG_URL at the heading of the newest version in this build.
+    Prefers versions that actually changed, since those are the ones with a
+    fresh changelog entry. GitHub anchors "## 1.26.400" as "#126400"."""
+    if not CHANGELOG_URL:
+        return ""
+    candidates = [new for _, _, new in changes if new] or [v for _, v in built.values()]
+    newest = max(candidates, key=version_key, default=None)
+    if not newest or not version_key(newest):
+        return f"**Changelog:** [Read what's new]({CHANGELOG_URL})"
+    anchor = newest.replace(".", "")
+    return f"**Changelog:** [Read what's new in {newest}]({CHANGELOG_URL}#{anchor})"
 
 
 def extract_version(text):
@@ -270,20 +302,29 @@ def build_bundle(mcpack_paths, dist_dir: Path) -> Path:
 
 
 def write_release_notes(root: Path, built: dict, changes: list, note: str, full_changelog_line: str):
-    lines = [f"## Packs in this build ({len(built)})", ""]
+    """Order is what a reader wants first: what's new, what's in the build,
+    what moved since last time, then the static footer. Packs and versions
+    go in tables so they line up in columns, which inline lists can't do."""
+    lines = []
+
+    links = [l for l in (build_changelog_link(built, changes), full_changelog_line) if l]
+    if links:
+        lines += ["## What's new", ""]
+        lines += [l + "  " for l in links[:-1]] + links[-1:]  # trailing double space = line break
+        lines.append("")
+
+    lines += [f"## Packs in this build ({len(built)})", "", "| Pack | Version |", "| :--- | :--- |"]
     for pack_id in sorted(built):
         _, version = built[pack_id]
-        lines.append(f"- **{pack_id}** — {version}")
+        lines.append(f"| {pack_id} | {version} |")
 
-    lines += ["", "## Version changes since last build", ""]
+    lines += ["", "## Version changes since the last build", ""]
     if changes:
-        for label, old, new in changes:
-            lines.append(f"- **{label}**: `{old or '(new pack)'}` → `{new or '(removed)'}`")
+        lines += ["| Pack | Previous | New |", "| :--- | :--- | :--- |"]
+        for label, old, new in sorted(changes):
+            lines.append(f"| {label} | {old or 'New pack'} | {new or 'Removed'} |")
     else:
         lines.append(f"_{note}_")
-
-    if full_changelog_line:
-        lines += ["", full_changelog_line]
 
     if RELEASE_NOTES_FOOTER:
         lines += ["", "---", "", RELEASE_NOTES_FOOTER]

@@ -19,12 +19,15 @@ env:
   BUNDLE_NAME_PREFIX: All-Vanilla-RTX-RPs-Bundle # <-- optional: name for the bundle .mcaddon (year.month.day is always appended)
   ENHANCEMENTS_DIR_NAME: __enhancements # <-- optional: change if this repo uses a different folder name (this is a folder/branch of resource pack is developed separately, but is merged down only for public builds)
   EXCLUDE_PATHS: "Vanilla-RTX-BTU, __VAULT" # <-- optional: comma-separated repo-relative folders to fully ignore
+  CHANGELOG_URL: "https://github.com/vanilla-rtx/vanilla-rtx/blob/master/CHANGELOG.md" # <-- optional: human-written changelog the release notes link to, jumping to the newest version's heading
   INDEX_FILE_NAME: index.json # <-- optional: machine-readable index of every pack, read by the Vanilla RTX App's pack updater
   RELEASE_NOTES_FOOTER: |
-    Download and import each individual `.mcpack`, or get the top `.mcaddon` file which bundles all `.mcpack` files in one package.
+    ### How to install
 
-    **It is strongly recommended to use the [Vanilla RTX App](https://github.com/vanilla-rtx/Vanilla-RTX-App) to launch Minecraft with RTX to avoid issues**, import and activate one of the provided Vanilla RTX resource packs, and you're good to go!
-    You may also use the app to automatically update the packs in the future, instead of manually downloading them from here!
+    Download and import each `.mcpack` on its own, or get the `.mcaddon` bundle, which imports every pack at once.
+
+    > It's strongly recommended to use the [Vanilla RTX App](https://github.com/vanilla-rtx/Vanilla-RTX-App) to launch Minecraft with RTX and avoid issues. Activate one of the Vanilla RTX resource packs, and you're good to go!  
+    The app can also automatically update your packs, so you won't have to manually download them from here again.
 
 
 permissions:
