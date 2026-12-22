@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "ice_crystal",
+    "metalness_emissive_roughness_subsurface": "ice_crystal_mers",
+    "normal": "ice_crystal_normal"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "icicle_side",
+    "metalness_emissive_roughness_subsurface": "icicle_side_mers",
+    "normal": "icicle_side_normal"
+  }
+}

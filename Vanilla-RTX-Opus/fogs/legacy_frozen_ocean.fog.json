@@ -1,104 +1,103 @@
 {
-  "format_version": "1.26.20",
-  "minecraft:fog_settings": {
-    "description": {
-      "identifier": "minecraft_rtx:fog_legacy_frozen_ocean"
-    },
-    "distance": {
-      "air": {
-        "fog_start": 0.92,
-        "fog_end": 1.0,
-        "fog_color": "#ABD2FF",
-        "render_distance_type": "render"
-      },
-      "water": {
-        "fog_start": 0.95,
-        "fog_end": 1.0,
-        "fog_color": "#44AFF5",
-        "render_distance_type": "render",
-        "transition_fog": {
-          "init_fog": {
-            "fog_start": 0.9,
-            "fog_end": 0.95,
-            "fog_color": "#44AFF5",
-            "render_distance_type": "render"
-          },
-          "min_percent": 0.25,
-          "mid_seconds": 5,
-          "mid_percent": 0.6,
-          "max_seconds": 30
-        }
-      },
-      "weather": {
-        "fog_start": 0.23,
-        "fog_end": 0.7,
-        "fog_color": "#666666",
-        "render_distance_type": "render"
-      },
-      "lava": {
-        "fog_start": 0.0,
-        "fog_end": 0.64,
-        "fog_color": "#991A00",
-        "render_distance_type": "fixed"
-      },
-      "lava_resistance": {
-        "fog_start": 2.0,
-        "fog_end": 4.0,
-        "fog_color": "#991A00",
-        "render_distance_type": "fixed"
-      }
-    },
-    "volumetric": {
-      "density": {
-        "air": {
-          "max_density": 0.023,
-          "max_density_height": 52,
-          "zero_density_height": 320
+    "format_version": "1.26.20",
+    "minecraft:fog_settings": {
+        "description": {
+            "identifier": "minecraft_rtx:fog_legacy_frozen_ocean"
         },
-        "weather": {
-          "max_density": 0.02875,
-          "max_density_height": 62,
-          "zero_density_height": 300
-        }
-      },
-      "media_coefficients": {
-        "air": {
-          "scattering": [
-            0.035,
-            0.036,
-            0.036
-          ],
-          "absorption": [
-            0.014,
-            0.019,
-            0.019
-          ]
+        "distance": {
+            "air": {
+                "fog_start": 0.92,
+                "fog_end": 1.0,
+                "fog_color": "#ABD2FF",
+                "render_distance_type": "render"
+            },
+            "water": {
+                "fog_start": 0.95,
+                "fog_end": 1.0,
+                "fog_color": "#44AFF5",
+                "render_distance_type": "render",
+                "transition_fog": {
+                    "init_fog": {
+                        "fog_start": 0.9,
+                        "fog_end": 0.95,
+                        "fog_color": "#44AFF5",
+                        "render_distance_type": "render"
+                    },
+                    "min_percent": 0.25,
+                    "mid_seconds": 5,
+                    "mid_percent": 0.6,
+                    "max_seconds": 30
+                }
+            },
+            "weather": {
+                "fog_start": 0.23,
+                "fog_end": 0.7,
+                "fog_color": "#666666",
+                "render_distance_type": "render"
+            },
+            "lava": {
+                "fog_start": 0.0,
+                "fog_end": 0.64,
+                "fog_color": "#991A00",
+                "render_distance_type": "fixed"
+            },
+            "lava_resistance": {
+                "fog_start": 2.0,
+                "fog_end": 4.0,
+                "fog_color": "#991A00",
+                "render_distance_type": "fixed"
+            }
         },
-        "water": {
-          "scattering": [
-            0.003,
-            0.0055,
-            0.0115
-          ],
-          "absorption": [
-            0.1,
-            0.068,
-            0.04
-          ]
-        },
-        "cloud": {
-          "scattering": [
-            0.045,
-            0.045,
-            0.045
-          ],
-          "absorption": [
-            0.045,
-            0.045,
-            0.045
-          ]
+        "volumetric": {
+            "density": {
+                "air": {
+                    "max_density": 0.25,
+                    "max_density_height": 62,
+                    "zero_density_height": 256
+                },
+                "weather": {
+                    "max_density": 0.167,
+                    "uniform": true
+                }
+            },
+            "media_coefficients": {
+                "air": {
+                    "scattering": [
+                        0.009248,
+                        0.01061,
+                        0.02094
+                    ],
+                    "absorption": [
+                        0.0389,
+                        0.03514,
+                        0.008
+                    ]
+                },
+                "water": {
+                    "scattering": [
+                        0.0033,
+                        0.009307,
+                        0.022
+                    ],
+                    "absorption": [
+                        0.45,
+                        0.3122,
+                        0.135
+                    ]
+                },
+                "cloud": {
+                    "scattering": [
+                        0.075,
+                        0.075,
+                        0.075
+                    ],
+                    "absorption": [
+                        0.075,
+                        0.075,
+                        0.075
+                    ]
+                }
+            }
         }
-      }
     }
-  }
 }
