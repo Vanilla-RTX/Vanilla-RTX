@@ -9,9 +9,12 @@ A few terms you'll run into:
 - **MER / MERS:** the material textures (metalness, emissive, roughness, and later subsurface scattering properties) of a block.
 - **Normal maps / Heightmaps:** texture maps that simulate surface details, like bumps and dents. Vanilla RTX uses heightmaps and Vanilla RTX Normals uses normal maps, and both packs use them to carve out the shape of each block and elevate its character in their own unique way. Heightmap changes therefore apply only to Vanilla RTX, and normal map changes only to Vanilla RTX Normals. Vanilla RTX Opus is affected by both.
 - **MCPE-{Bug ID}:** a bug report on Mojang's issue tracker, [Mojira](https://bugs.mojang.com/).
+- **Supervanilla RTX only:** Impacts visuals only when [Supervanilla RTX](http://vanillartx.net/supervanilla-rtx) shader mod is in use, relying on extra shader features.
+
 
 # Table of Contents
 
+- [1.26.400](#126400) – Deep Freeze
 - [1.26.310](#126310)
 - [1.26.39](#12639) – Supervanilla RTX Adaption
 - [1.26.34](#12634) – Wilderness Bound
@@ -57,6 +60,63 @@ A few terms you'll run into:
 > Updates without a title generally comprised incremental improvements and revisions that gradually built up Vanilla RTX's many qualities over time, without focusing on any one central theme or major change.
 
 ---
+
+## 1.26.400
+
+*Deep Freeze game drop and cold biome fog overhaul, which completes the fog overhaul. This changelog includes all changes since 1.26.39.*
+
+### Changes
+
+- Added full support for the new Deep Freeze blocks, including brittle ice, icicles, ice crystals, snow bricks, packed ice bricks, chiseled packed ice, and the new calcite block set (polished calcite, polished calcite bricks, and calcite pillars)
+> Also covers the updated jukebox textures. As always, the PBR textures for newer block sets remain fully consistent with older materials, with interesting features tied to their block types and families.
+
+- Overhauled the fog of all cold biomes, and revised the fog of many older biomes
+> All 90 biomes now feature unique configurations with variations, with clusters of biomes following archetypes that decide their color, atmosphere, and height. Water colors now closely follow Fancy graphics water colors across all biomes. The fog overhaul is complete after 2 years, thanks for standing by! Revisions continue.
+
+- Ice Caves biome now has its very own unique fog and atmosphere, which is similar to the other cold biomes overhauled in this update in terms of atmosphere, but like all other caves, its max density starts further down, foggy caves!
+
+- Added PBR overrides for all armor, including player and nautilus armor, but not horse armor (Supervanilla RTX only)
+
+- Creeper's swelling overlay is now a texture instead of a color, so its textures can glow during the swell-and-explode sequence (Supervanilla RTX only)
+
+- Tipped arrow tips now glow (Supervanilla RTX only)
+
+- Freezing potions now glow (Supervanilla RTX only)
+
+- Added PBR textures to the remaining conduit textures (unused for now) and embedded their emissivity into the alpha channel for Supervanilla RTX
+
+- Glow lichen's invisible emissivity is now more chaotic/less uniform, with a falloff from the opaque parts of the texture to improve its appearance with Supervanilla RTX.
+
+- Fixed creaking eyes glowing when the creaking isn't alert
+
+- Healthy iron golems now use their PBR override texture
+
+- Decreased emissive intensity of trial keys (Supervanilla RTX only)
+
+- Adjusted the emissivity of the light block when held
+
+- Revised cactus subsurface scattering
+
+- Maximized heightmap brightness in many textures, with no visual difference in Vanilla RTX
+> The POM data in Vanilla RTX Normals and Opus is derived/inherited from Vanilla RTX's heightmaps during build, so darker heightmaps caused unnecessary recession on the surface of some blocks when used with Supervanilla RTX. In effect, there's a minor improvement to Vanilla RTX Normals and Opus with Supervanilla RTX, and no visible change otherwise.
+
+- Adjusted ancient debris side and End Portal Frame eye normal maps and heightmaps
+- Updated format version of client biomes to the latest
+- Minimum required Minecraft version is now 1.26.70
+
+### Enhancements
+
+- Enhanced the new freezing particles from the Deep Freeze game drop for ray tracing
+- Minimized the phantom eye workaround
+> The eyes now follow the face using the vanilla animation instead of a custom one, and the eye-face detachment issue of the previous method has been resolved.
+
+- Minimized the enderman eye extra geometry footprint
+- Improved the tropical fish fin workaround, some pixels on the fins were previously missing depending on the variant.
+- Improved the breeze wind fix, and dimmed the wind layers further
+- Synced copper golem flower geometry with vanilla
+- Rebased baby zombie villager layers on the current vanilla model
+- Removed the spyglass scope workaround, as Mojang fixed the issue upstream in 27.0.20 Preview, and the current fix would've soon caused issues.
+
 
 ## 1.26.310
 
