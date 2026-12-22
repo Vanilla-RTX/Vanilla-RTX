@@ -32,7 +32,7 @@
           "zero_density_height": 129
         },
         "weather": {
-          "max_density": 0.35,
+          "max_density": 0.24,
           "uniform": true
         }
       },
