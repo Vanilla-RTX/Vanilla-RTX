@@ -63,7 +63,7 @@ A few terms you'll run into:
 
 ## 1.26.400
 
-*Deep Freeze game drop and cold biome fog overhaul, which completes the fog overhaul. This changelog includes all changes since 1.26.39.*
+*Deep Freeze game drop and cold biome fog overhaul, which completes the fog overhaul. This changelog includes all changes since 1.26.310.*
 
 ### Changes
 
@@ -115,8 +115,9 @@ A few terms you'll run into:
 - Improved the breeze wind fix, and dimmed the wind layers further
 - Synced copper golem flower geometry with vanilla
 - Rebased baby zombie villager layers on the current vanilla model
-- Removed the spyglass scope workaround, as Mojang fixed the issue upstream in 27.0.20 Preview, and the current fix would've soon caused issues.
+- Removed the spyglass scope workaround, as Mojang fixed the issue upstream in 27.0.20 Preview, and the old workaround would've soon caused issues.
 
+---
 
 ## 1.26.310
 
@@ -136,6 +137,7 @@ A few terms you'll run into:
 
 - Reworked Snow, Powder Snow, and Snowed grass side MERs in preparation for the new snow bricks to make room for coherence across the snow textures, darker/bluer parts are now generally deemed more wet
 
+---
 
 ## 1.26.39
 
@@ -155,6 +157,7 @@ A few terms you'll run into:
 
 - Removed several entity enhancements that targeted unmodified Minecraft RTX, such as glowing entity eyes, in favor of Supervanilla RTX's proper emissive entity textures, which are now fully included with the pack where needed.
 
+---
 
 ## 1.26.34
 
