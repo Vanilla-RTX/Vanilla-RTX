@@ -12,7 +12,7 @@ Vanilla RTX Resource Packs for Minecraft with Ray Tracing.
 
 ## Description
 
-This project maintains full ray tracing support for Minecraft’s default resources in a manner that integrates seamlessly while bringing together a cohesive art direction for Minecraft RTX that remains fanatically faithful to the vanilla game.
+This project maintains full ray tracing support for Minecraft’s default resources in a manner that integrates seamlessly while bringing together a cohesive art direction for Minecraft RTX that remains fanatically faithful to the vanilla game. Recommended to use in conjunction with the [Supervanilla](https://vanillartx.net/supervanilla-rtx) RTX shader mod.
 
 <p align="center"> <a href="https://apps.microsoft.com/detail/9n6pcrz5v9dj?referrer=appbadge&mode=full">
 <img alt="GetfromVanillaRTXAppBanner" src=".github/assets/GetFromAppBanner.png" />
@@ -24,14 +24,13 @@ This project maintains full ray tracing support for Minecraft’s default resour
 - Every possible vanilla block is supported (Creative, Education Edition, secret or unobtainable blocks, etc...)
 - All blocks feature highly detailed, unique material designs that remain consistent across different blocks made of similar materials.
 - Compatibility errors of vanilla resources with ray tracing are resolved through [Enhancements](https://vanillartx.net/enhancements) as much as possible.
-- The packs are regularly updated for full coverage of the latest Minecraft updates.  
+- The packs are regularly updated for full coverage of the latest Minecraft update for as long as I can.  
 - Related Projects & Extensions:
   - **[Vanilla RTX App (Recommended):](https://github.com/vanilla-rtx/Vanilla-RTX-App)** A companion app that lets you easily access everything you're ever going to need to use Minecraft RTX, adjust fog & lighting, materials in PBR resource packs, with automated package updates for Vanilla RTX and much more... 
   - **[Vanilla RTX Add-Ons:](https://mcpedl.com/vanilla-rtx-add-ons)** A series of smaller packs that can be modularly applied over Vanilla RTX to give certain blocks interesting non-vanilla properties.
   - **[Chemistry RTX:](https://mcpedl.com/chemistry-rtx/)** Additional world-only resource packs to extend ray tracing support to content available under the Minecraft: Education Edition toggle.
   - **[Creative RTX:](http://mcpedl.com/creative-rtx):** Replaces all Education Edition Element block textures with high definition and exotic materials for creative builds using ray tracing.
-  - **[Vanilla Vibrant Visuals:](https://github.com/vanilla-rtx/Vanilla-PBR)** Branches of Vanilla RTX resource packs for Vibrant Visuals graphics mode usable on a wider range of hardware.  
-  
+
 Initial goal of this project was to create a fresh Bedrock Edition equivalent of [Vanilla Normals Renewed](https://github.com/Poudingue/Vanilla-Normals-Renewed). This effort later evolved into Vanilla RTX Normals. Vanilla RTX now strives to provide an ideal default ray-traced Minecraft experience for all Bedrock Edition players.  
 
 ## Images
@@ -59,17 +58,16 @@ Initial goal of this project was to create a fresh Bedrock Edition equivalent of
 More at Vanilla RTX's [CurseForge](https://www.curseforge.com/minecraft-bedrock/texture-packs/vanilla-rtx/gallery) & [Website](https://vanillartx.net/gallery) galleries.  
 
 ## Usage Tips
-- For Installation: Each folder in this repository is a complete package. To import one, download and extract the whole repo, compress any of the folders' contents into a `.zip` file, rename the `.zip` extension to `.mcpack`, then open it with Minecraft to import while the game is closed.  
-[Vanilla RTX App](https://github.com/vanilla-rtx/Vanilla-RTX-App) automates this process and shows you whether updates are available, allowing you to keep the resource packs up-to-date for the latest version of the game with ease.
 
 - Activation issues: There is a problem that will keep Vanilla RTX from loading. To prevent this, ray tracing must be enabled before joining a world. However since Minecraft 1.21.60, ray tracing can only be initially toggled while inside a world.  
-Workaround: While in the main menu, head to video settings, turn on `Allow In-Game Graphics Mode Switching` then join any world, enable ray tracing from the dropdown graphics mode menu in video settings (you may experience issues at first), now exit to the main menu and rejoin. Once ray tracing is enabled, do not turn it off to prevent this issue from occurring again.
-The [Vanilla RTX App](https://github.com/vanilla-rtx/Vanilla-RTX-App) circumvents all of this by launching the game with ray tracing pre-enabled. (Recommended while [MCPE-191513](https://bugs.mojang.com/browse/MCPE/issues/MCPE-191513) and [MCPE-121850](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121850) persist).
+Workaround: While in the main menu, head to video settings, turn on `Allow In-Game Graphics Mode Switching` then join any world, enable ray tracing from the dropdown graphics mode menu in video settings, you may experience issues at first, if that happens exit to the main menu and rejoin. Once ray tracing is enabled, do not turn it off to prevent this issue from occurring again.
+> Note: The [Vanilla RTX App](https://github.com/vanilla-rtx/Vanilla-RTX-App) circumvents all of this by launching the game with ray tracing pre-enabled. (Recommended while [MCPE-191513](https://bugs.mojang.com/browse/MCPE/issues/MCPE-191513) and [MCPE-121850](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121850) persist).
 
 - If you're experiencing performance issues, [disable Minecraft's VSync](https://youtu.be/CKK1VSbGGnk), you can keep VSync on in your graphics card's control panel. This also reduces input latency when compared to Minecraft's VSync. (VSync is automatically disabled by the Vanilla RTX App while [MCPE-121850](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121850) persists)
 
-- If you've encountered visual glitches, be informed that they are most likely issues tied to the game, everything was already done in this pack to solve as many of them as possible, for an up-to-date list of the fixes [visit this page](https://vanillartx.net/enhancements).  
+- If you've encountered visual glitches, they are most likely issues tied to the game, everything was already done in this pack to solve as many of them as possible, for an up-to-date list of the fixes [visit this page](https://github.com/vanilla-rtx/Minecraft-RTX-Bug-Tracking/blob/master/README.md#fixed-by-vanilla-rtx).
 However there are limits to resource packs, and most of the remaining issues you may encounter can only be solved by Mojang. They're likely already reported at [bugs.mojang.com](https://bugs.mojang.com/), consider voting for them.
+> Note: Using [Supervanilla RTX](https://vanillartx.net/supervanilla-rtx), alongside Vanilla RTX, will give you the maximum possible number of bug fixes at once.
 
 - Always ensure that world, server or realm resource packs aren't overriding Vanilla RTX to avoid issues.
 
@@ -77,14 +75,15 @@ However there are limits to resource packs, and most of the remaining issues you
 
 - If the game window appears black, exit full-screen (press F11), close the game, relaunch the game and continue to play without entering full-screen mode.
 
-Find a complete list of unresolved Minecraft RTX issues from the link below. Vote for issues that impact you to help get Mojang's attention.
-[github.com/vanilla-rtx/Minecraft-RTX-Bug-Tracking/blob/master/README.md](https://github.com/vanilla-rtx/Minecraft-RTX-Bug-Tracking/blob/master/README.md)
+Find a complete list of unresolved Minecraft RTX issues from the link below.
+[Minecraft-RTX-Bug-Tracking](https://github.com/vanilla-rtx/Minecraft-RTX-Bug-Tracking/blob/master/README.md).
 
-## Copyright
-[View License](https://github.com/vanilla-rtx/Vanilla-RTX/blob/master/LICENSE.txt) 
+## Copyright & Disclaimer
+
+<a href="https://github.com/vanilla-rtx/Vanilla-RTX/blob/master/LICENSE.txt"><u>View License</u></a>
 
 Reminder:  
-Vanilla RTX and its derivative works are completely free to download and use, any project that uses them is also required to remain free.  
+Vanilla RTX and its derivative works are completely free to download and use, any project that uses their files is also required to remain free.  
 However be aware there are many non-attributed copies of Vanilla RTX that circulate, often under entirely different names and even for sale. These copies may, at best, replicate the version available on this page.
 
 Disclaimers:  
