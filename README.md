@@ -12,7 +12,8 @@ Vanilla RTX Resource Packs for Minecraft with Ray Tracing.
 
 ## Description
 
-This project maintains full ray tracing support for Minecraft’s default resources in a manner that integrates seamlessly while bringing together a cohesive art direction for Minecraft RTX that remains fanatically faithful to the vanilla game. Recommended to use in conjunction with the [Supervanilla](https://vanillartx.net/supervanilla-rtx) RTX shader mod.
+This project maintains full ray tracing support for Minecraft’s default resources in a manner that integrates seamlessly while bringing together a cohesive art direction for Minecraft RTX that remains fanatically faithful to the vanilla game.
+> Recommended to use in conjunction with the [Supervanilla](https://vanillartx.net/supervanilla-rtx) RTX shader mod to unlock extra features, and get fixes to numerous bug that are beyond the reach of this resource pack.
 
 <p align="center"><a href="https://apps.microsoft.com/detail/9n6pcrz5v9dj?referrer=appbadge&mode=full">
 <img alt="Get the Vanilla RTX App" src=".github/assets/GetFromAppBanner.png" width="754" />
